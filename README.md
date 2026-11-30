@@ -1,6 +1,8 @@
 # cbbtc-grid-scalper
 
 [![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/daring-otter-85/btc-race-4h-scalper/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/daring-otter-85/btc-race-4h-scalper/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A disciplined scalping bot for the make.fun BTC 4-hour race
 (`btc-race-4h-20261129-1500`). It trades Coinbase Wrapped BTC (cbBTC)
